@@ -1,12 +1,15 @@
 {
-  "done": 1646,
-  "todo": 28,
+  "done": 1671,
+  "todo": 21,
   "won": 26,
   "won_amount_krw": 159600,
-  "closed_keys_count": 5376,
-  "rules_version": "2026-12-31.v1.103",
-  "updated_at": "2026-12-31T03:51:30+09:00",
+  "closed_keys_count": 5836,
+  "rules_version": "2027-01-01.v1.118",
+  "updated_at": "2027-01-01T04:15:00+09:00",
   "hub": "gomaji",
-  "d0_open_count": 240,
+  "total": 4029,
+  "d0": 1,
+  "queued": 1027,
+  "d0_open_count": 139,
   "migration_done_at": "2026-12-31T03:26:00+09:00"
 }
