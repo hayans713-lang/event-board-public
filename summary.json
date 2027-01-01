@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-02T00:48:00+09:00",
-  "rules_version": "2027-01-02.v1.129",
+  "updated_at": "2027-01-02T00:53:41+09:00",
+  "rules_version": "2027-01-02.v1.130",
   "done": 1710,
   "todo": 16,
-  "closed_keys_count": 6045,
+  "closed_keys_count": 6056,
   "won": 26,
   "won_amount_krw": 159600,
   "pii_sanitized": true,
