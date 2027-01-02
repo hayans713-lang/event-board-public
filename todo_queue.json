@@ -2,16 +2,6 @@
   "updated_at": "2027-01-02T00:17:04+09:00",
   "items": [
     {
-      "k": "naverform:7T2c2PxVMZO",
-      "o": "한국잡월드",
-      "t": "한국잡월드 미래직업관 MV 댓글 이벤트",
-      "deadline": "2027-01-03",
-      "u": "https://form.naver.com/response/7T2c2PxVMZO",
-      "p": "BHC 후라이드+콜라 1.25L (10명)",
-      "r": "12/24 닭아지(86차) — #29 ④ 자동 신규 무료 이벤트 탐색 신규 후보 → todo(직접 참여·네이버 로그인+영상 댓글): 브라우저 접속 시 nid.naver.com 로그인 리다이렉트 확인 · 2027-01-03 마감·BHC 후라이드+콜라 1.25L 10명·미래직업관 MV 영상 댓글 이벤트(영상 댓글 후 네이버폼 인증 제출) · 네이버 로그인·영상 댓글 필요 → 4인 대리 불가 · #32 미확인(폼 내부 접근 불가)",
-      "channel": "naver"
-    },
-    {
       "k": "googleform:1FAIpQLSdaCAXyKA2BvMqnRSKlBx0b3Fo3qYx_1ETYE4bHqUPlf912Pg",
       "o": "센티언트(Sentient)",
       "t": "센티언트와 함께하는 따뜻한 겨울나기 (크리스마스 & 연말 퀴즈 이벤트)",
@@ -175,7 +165,7 @@
       "deadline": "2027-01-05"
     }
   ],
-  "count": 16,
+  "count": 15,
   "hold_count": 0,
   "updated_by": "songaji"
 }
